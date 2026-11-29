@@ -49,12 +49,12 @@ export const CASE_STUDIES: Record<"cold-war" | "stec", CaseStudyData> = {
       en: [
         { label: "Period", value: "2025 – Present" },
         { label: "Tools", value: "Figma · Affinity" },
-        { label: "Works", value: "21 assets" },
+        { label: "Works", value: "23 assets" },
       ],
       ru: [
         { label: "Период", value: "2025 – сейчас" },
         { label: "Софт", value: "Figma · Affinity" },
-        { label: "Работ", value: "21 ассет" },
+        { label: "Работ", value: "23 ассета" },
       ],
     },
     quote: {
@@ -87,6 +87,7 @@ export const CASE_STUDIES: Record<"cold-war" | "stec", CaseStudyData> = {
           { src: "/assets/cases/cold-war/banner-mc.webp", alt: "Valley View — McDowald's banner" },
           { src: "/assets/cases/cold-war/banner-glasses.webp", alt: "Valley View — Glasses banner" },
           { src: "/assets/cases/cold-war/banner-bettercall.webp", alt: "Valley View — Better Call banner" },
+          { src: "/assets/cases/cold-war/banner-adrent.webp", alt: "Valley View — Your Ad Here banner" },
           { src: "/assets/cases/cold-war/banner-adrentger.webp", alt: "Fulda Gap — Adrentger banner" },
           { src: "/assets/cases/cold-war/banner-anvelopp.webp", alt: "Fulda Gap — Anvelopp banner" },
           { src: "/assets/cases/cold-war/banner-gymger.webp", alt: "Fulda Gap — Gymger banner" },
@@ -110,6 +111,7 @@ export const CASE_STUDIES: Record<"cold-war" | "stec", CaseStudyData> = {
         id: "cw-posters",
         title: { en: "Posters & Signage", ru: "Постеры и таблички" },
         items: [
+          { src: "/assets/cases/cold-war/poster-military-freedom.webp", alt: "Valley View — US Army Enlist Now poster" },
           { src: "/assets/cases/cold-war/poster-viva-che.webp", alt: "Vavidas, Cuba — Viva Che poster" },
           { src: "/assets/cases/cold-war/poster-26.webp", alt: "Vavidas, Cuba — 26 de Julio poster" },
           { src: "/assets/cases/cold-war/poster-afga.webp", alt: "Fulda Gap — AFGA poster" },

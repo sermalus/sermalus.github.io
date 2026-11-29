@@ -159,7 +159,7 @@ export const PROJECTS_RU: Record<ProjectItem["id"], Partial<ProjectItem>> = {
     meta: [
       { label: "Период", value: "2025 – сейчас" },
       { label: "Софт", value: "Figma · Affinity" },
-      { label: "Работ", value: "21 ассет" },
+      { label: "Работ", value: "23 ассета" },
     ],
     deliverables: [
       "Коммерческие вывески",

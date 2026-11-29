@@ -78,7 +78,7 @@ export const PROJECTS: ProjectItem[] = [
     meta: [
       { label: "Period", value: "2025 – Present" },
       { label: "Tools", value: "Figma · Affinity" },
-      { label: "Works", value: "21 assets" },
+      { label: "Works", value: "23 assets" },
     ],
     deliverables: [
       "Commercial signage",
@@ -92,7 +92,7 @@ export const PROJECTS: ProjectItem[] = [
       { src: "/assets/previews/cw-3.webp", alt: "In-game menu boards", page: 47 },
     ],
     portfolioPage: 31,
-    workCount: 21,
+    workCount: 23,
     links: [
       {
         label: "Roblox Game",
